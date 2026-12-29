@@ -14,7 +14,7 @@
 
 ## 📊 Planilha de Autoavaliação
 
-[**📄 Acessar Planilha de Autoavaliação (Excel)**](./auto_avaliacao_atividades.xlsx)
+A planilha de autoavaliação não está neste repositório; adicione-a ou atualize esta referência quando estiver disponível.
 
 ---
 
@@ -24,15 +24,15 @@ O repositório foi organizado adotando uma estrutura rígida de pastas por aula.
 
 Navegue pelos links abaixo para acessar os relatórios específicos e os arquivos de cada módulo:
 
-*   **[Aula 1.1: Introdução à Modelagem de Domínio](./Aula_1.1_Introducao_Modelagem/)**
-*   **[Aula 1.2: Modelos Mentais e Conhecimento Compartilhado](./Aula_1.2_Modelos_Mentais/)**
-*   **[Aula 1.3: Histórico e Evolução das técnicas de Modelagem de Software](./Aula_1.3_Historico/)**
-*   **[Aula 2.1: Introdução ao Projeto Orientado pelo Domínio](./Aula_2.1_Introducao_DDD/)**
-*   **[Aula 4.1: Contextos Delimitados (Bounded Contexts e Subdomínios)](./Aula_4.1_Contextos_Delimitados/)**
-*   **[Aula 5.1: Design Estratégico e Mapeamento de Contextos](./Aula_5.1_Design_Estrategico/)**
-*   **[Aula 6.1: Design Tático (Value Objects, Entidades e Agregados)](./Aula_6.1_Design_Tatico/)**
-*   **[Aula 6.2: Design Tático (Serviços, Eventos, Fábricas e Repositórios)](./Aula_6.2_Design_Tatico/)**
-*   **[Aula 7.2: Arquitetura e Modelos de Domínio (Hexagonal, Camadas e Microsserviços)](./Aula_7.2_Arquitetura/)**
+*   **[Aula 1.1: Introdução à Modelagem de Domínio](./Aula%201.1%20-%20Introdu%C3%A7%C3%A3o%20%C3%A0%20Modelagem%20de%20Dom%C3%ADnio/)**
+*   **[Aula 1.2: Modelos Mentais e Conhecimento Compartilhado](./Aula%201.2%20-%20Modelos%20Mentais%20e%20Conhecimento%20Compartilhado/)**
+*   **[Aula 1.3: Histórico e Evolução das técnicas de Modelagem de Software](./Aula%201.3%20-%20Hist%C3%B3rico%20e%20Evolu%C3%A7%C3%A3o%20das%20t%C3%A9cnicas%20de%20Modelagem%20de%20Software/)**
+*   **[Aula 2.1: Introdução ao Projeto Orientado pelo Domínio](./Aula%202.1%20-%20Introdu%C3%A7%C3%A3o%20ao%20Projeto%20Orientado%20pelo%20Dom%C3%ADnio/)**
+*   **[Aula 4.1: Contextos Delimitados (Bounded Contexts e Subdomínios)](./Aula%204.1%20-%20Contextos%20Delimitados/)**
+*   **[Aula 5.1: Design Estratégico e Mapeamento de Contextos](./Aula%205.1%20-%20Design%20Estrat%C3%A9gico%20e%20Mapeamento%20de%20Contextos/)**
+*   **[Aula 6.1: Design Tático (Value Objects, Entidades e Agregados)](./Aula%206.1%20-%20Design%20T%C3%A1tico%20e%20Padr%C3%B5es%20de%20Modelos%20de%20Dom%C3%ADnio/)**
+*   **[Aula 6.2: Design Tático (Serviços, Eventos, Fábricas e Repositórios)](./Aula%206.2%20-%20Design%20T%C3%A1tico%20e%20Padr%C3%B5es%20de%20Modelos%20de%20Dom%C3%ADnio/)**
+*   **[Aula 7.2: Arquitetura e Modelos de Domínio (Hexagonal, Camadas e Microsserviços)](./Aula%207.2%20-%20Arquitetura%20e%20Modelos%20de%20Dom%C3%ADnio/)**
 
 ---
 
